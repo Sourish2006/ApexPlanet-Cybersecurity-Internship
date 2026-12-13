@@ -1,8 +1,7 @@
 # ApexPlanet Cybersecurity Internship
 
 **Cybersecurity & Ethical Hacking Internship**  
-**Organization:** ApexPlanet Software Pvt. Ltd.  
-**Internship Duration:** 1 December 2026 – 29 January 2027  
+**Organization:** ApexPlanet Software Pvt. Ltd.   
 **Domain:** Cybersecurity & Ethical Hacking
 
 ---
